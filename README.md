@@ -1,4 +1,4 @@
-# BoscoSoft AI-SDLC skills
+# Frappe AI-SDLC skills
 
 The BoscoSoft AI-SDLC Playbook v1.1 as installable agent skills for Frappe and ERPNext projects. The
 agent works on its own inside each stage and stops at every gate until a person decides.
