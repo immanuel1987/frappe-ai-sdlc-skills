@@ -40,6 +40,7 @@ Please confirm these as team standard, or change them.
 | UI/UX is the only gate that can be "not applicable" | other stages are scaled, not skipped |
 | Merge after gate 09 when §20 requires a security review | the playbook does not state when the merge happens |
 | Accounting and stock rules, data reconciliation, cutover | engineering judgement for ERPNext, not playbook text |
+| Frontend and Vue companions in `skill-governance.md` | requested by the team for Vue screens and UI review; the playbook names only frontend-design and web-design-guidelines for UI work |
 
 ## Points in the playbook to correct
 

@@ -57,3 +57,41 @@ Points to know:
   github-actions-review, deployment-readiness, release-review, database-review, performance-audit,
   indexing-review. Their source is `[OPEN]`: do not guess a repository for them. The bosco skills
   cover the purpose of most of them; the Cloudflare and AWS reviews are not covered.
+
+## Frontend and Vue companions, checked against their repositories on 21 December 2026
+
+Added by the team, not named in the playbook. Use them in stage 03 for screens and in stage 06 for
+Vue code, only after stage 03 has approved a custom page or Vue app. Frappe Desk forms, lists and
+workspaces come first, as `bosco-03-ux-validation` says; these skills advise and do not change scope.
+
+| Stage | Skill | Repository | Commit checked | Agent can start it? |
+|---|---|---|---|---|
+| 03 | ui-design | frappe/skills | d213dce | yes |
+| 03 | frontend-design | anthropics/skills | c82f95b | yes |
+| 03, 07 | web-design-guidelines | vercel-labs/agent-skills | 18e8440 | yes |
+| 03 | ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | 52f80ca | yes |
+| 03, 07 | impeccable | pbakaus/impeccable | cd6468b | yes |
+| 06 | frontend-development | lubusIN/frappe-skills | 8c17430 | yes |
+| 06 | vue-best-practices | vuejs-ai/skills | 198f0cd | yes |
+| 06 | vue | antfu/skills | 33347c7 | yes |
+
+Install one at a time after approval, for example
+`npx skills add vercel-labs/agent-skills --skill web-design-guidelines`.
+
+Points to know:
+
+- `ui-design` is from Frappe's own repository and covers general UI judgement only.
+  `frontend-development` is from lubusIN, not Frappe: it builds Vue 3 frontends with Frappe UI.
+- `ui-patterns` (asked for under lubusIN/frappe-skills) was **not found** in that repository.
+- `typeset`, `polish` and `audit` are no longer separate skills in pbakaus/impeccable; they are
+  commands inside `impeccable`. `normalize` was **not found** there at all.
+- `impeccable` runs a native engine. On first use its launcher downloads the binary from the
+  pbakaus/impeccable GitHub releases into `~/.impeccable`, checked against the checksums shipped in
+  the skill, and it may offer to install editor hooks. Its `live` mode injects a script into the page
+  from a local server. The skills.sh scanners rated it Critical (Snyk, 3 issues) and raised one Socket
+  alert on 21 December 2026: read those reports before approving it, and refuse the hook offer unless a
+  person has approved it.
+- `ui-ux-pro-max` runs local Python search scripts over bundled CSV data. No network calls were found.
+- `web-design-guidelines` reads its bundled rules and is told not to fetch them from the network.
+- `vue-best-practices`, `vue`, `ui-design`, `frontend-design` and `frontend-development` are
+  instructions and reference text only.
