@@ -8,7 +8,8 @@ description: BoscoSoft stage 06, development. Implements approved Frappe or ERPN
 Work through the approved tickets on your own, one at a time, in dependency order.
 
 **Entry:** `sdlc.py check 06` must pass. If it does not, do not write code: go to the blocking gate.
-Load `bosco-frappe-standards` and the route's skill.
+Load `bosco-frappe-standards` and the route's skill. For Vue code, use the Vue companions in
+`bosco-sdlc/references/skill-governance.md` if they are installed.
 
 ## Before the first edit
 

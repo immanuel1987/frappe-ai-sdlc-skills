@@ -6,7 +6,8 @@ description: BoscoSoft stage 03, UI/UX validation. Checks and chooses the user e
 # Stage 03: UI/UX validation (playbook §6, prompt D)
 
 Find out whether people can do the job before paying for the full build. The existing product design
-is the baseline. UX skills advise; they do not change approved scope.
+is the baseline. UX skills advise; they do not change approved scope. The approved UI and Vue
+companions are listed in `bosco-sdlc/references/skill-governance.md`.
 
 **Entry:** `sdlc.py check 03` passes. If no screen changes, ask a person to mark it: `sdlc.py na 03`.
 
